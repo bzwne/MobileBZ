@@ -1,0 +1,31 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Kotlin source files
+*.kt text eol=lf
+*.kts text eol=lf
+
+# XML (Android layout/manifest files)
+*.xml text eol=lf
+
+# Gradle build files
+*.gradle text eol=lf
+*.properties text eol=lf
+
+# Shell scripts (Mac/Linux)
+*.sh text eol=lf
+
+# Windows batch scripts
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Binary files (don't mess with these)
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.keystore binary
+*.jks binary
+*.apk binary
+*.aab binary
